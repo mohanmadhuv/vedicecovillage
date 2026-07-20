@@ -5,7 +5,7 @@ import styles from "./experienceGrid.module.css";
 const CARDS = [
   {
     slot: "Devotional life",
-    image: "/images/experience-devotional.png",
+    image: "/images/experience-devotional.jpg",
     title: "Devotional Life & Darshan",
     body: "Morning kirtan, temple darshan, and Bhagavatam class — practice as it's always been, not staged for a crowd.",
   },

@@ -13,25 +13,29 @@ export function HomeHero() {
       />
       <div className={styles.scrim} aria-hidden="true" />
 
-      <div className={styles.content}>
-        <p className={styles.eyebrow}>Gruetli-Laager, Tennessee</p>
-        <h1 className={styles.title}>Vedic Ecovillage</h1>
-        <p className={styles.lead}>
-          Same hour. Two lives. Come home to the one that&rsquo;s real.
-        </p>
-        <div className={styles.actions}>
-          <a href="/visit" className={styles.primary}>
-            Plan Your Visit
-          </a>
-          <a href="/volunteering" className={styles.secondary}>
-            Volunteer
-          </a>
-        </div>
-      </div>
+      <div className={styles.container}>
+        <div className={styles.inner}>
+          <div className={styles.content}>
+            <p className={styles.eyebrow}>Gruetli-Laager, Tennessee</p>
+            <h1 className={styles.title}>Vedic Ecovillage</h1>
+            <p className={styles.lead}>
+              Same hour. Two lives. Come home to the one that&rsquo;s real.
+            </p>
+            <div className={styles.actions}>
+              <a href="/visit" className={styles.primary}>
+                Plan Your Visit
+              </a>
+              <a href="/volunteering" className={styles.secondary}>
+                Volunteer
+              </a>
+            </div>
+          </div>
 
-      <div className={styles.scrollCue} aria-hidden="true">
-        <span>Scroll</span>
-        <span className={styles.scrollLine} />
+          <div className={styles.scrollCue} aria-hidden="true">
+            <span>Scroll</span>
+            <span className={styles.scrollLine} />
+          </div>
+        </div>
       </div>
     </section>
   );
