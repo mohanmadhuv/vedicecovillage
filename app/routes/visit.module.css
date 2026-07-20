@@ -1,0 +1,19 @@
+.splitRow {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .splitRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.paragraph {
+  margin: 0;
+  color: var(--color-concrete);
+  font-size: 1rem;
+  line-height: 1.65;
+}

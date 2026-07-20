@@ -1,0 +1,47 @@
+.image,
+.placeholder {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--color-sage) 0px,
+    var(--color-sage) 12px,
+    var(--color-ochre) 12px,
+    var(--color-ochre) 24px
+  );
+  opacity: 0.35;
+}
+
+.slotLabel {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-ink) 70%, transparent);
+  color: var(--color-dawn-cream);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.aspect16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.aspect4x3 {
+  aspect-ratio: 4 / 3;
+}
+
+.aspect1x1 {
+  aspect-ratio: 1 / 1;
+}
+
+.aspect3x4 {
+  aspect-ratio: 3 / 4;
+}

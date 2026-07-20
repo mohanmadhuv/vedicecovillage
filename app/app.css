@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  /* Vedic Ecovillage brand tokens — Visual & Brand Direction spec (Notion) */
+  --color-asphalt: #24211e;
+  --color-concrete: #6e6a61;
+  --color-dawn-cream: #f3ebdc;
+  --color-terracotta: #c1592c;
+  --color-ochre: #d9a441;
+  --color-sage: #6e7f5c;
+  --color-ink: #1c1a16;
+}
+
+html,
+body {
+  @apply bg-dawn-cream text-ink;
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

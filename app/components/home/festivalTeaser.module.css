@@ -1,0 +1,49 @@
+.teaser {
+  position: relative;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.image {
+  border-radius: 1rem;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  border-radius: 1rem;
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--color-ink) 75%, transparent),
+    transparent 60%
+  );
+  color: var(--color-dawn-cream);
+}
+
+.eyebrow {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ochre);
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  max-width: 32rem;
+}
+
+.link {
+  color: var(--color-dawn-cream);
+  font-weight: 600;
+  text-decoration: underline;
+  width: fit-content;
+}

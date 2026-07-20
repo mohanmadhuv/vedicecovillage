@@ -1,0 +1,53 @@
+.footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 3rem 1.5rem 2rem;
+  background: var(--color-asphalt);
+  color: var(--color-dawn-cream);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.wordmark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.address {
+  margin: 0;
+  color: var(--color-concrete);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.heading {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ochre);
+}
+
+.column a {
+  color: var(--color-dawn-cream);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.column a:hover {
+  color: var(--color-terracotta);
+}
+
+.tagline {
+  margin: 0;
+  color: var(--color-concrete);
+  font-size: 0.9rem;
+  font-style: italic;
+}

@@ -1,0 +1,32 @@
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.columnHeading {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.columnBody {
+  color: var(--color-concrete);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.columnBody ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.columnBody li {
+  margin-bottom: 0.35rem;
+}
